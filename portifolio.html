@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rinisha Portfolio</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-950 text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full bg-slate-900 shadow-lg z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+            <h1 class="text-2xl font-bold text-cyan-400">
+                Rinisha P
+            </h1>
+
+            <ul class="hidden md:flex gap-8">
+                <li><a href="#home" class="hover:text-cyan-400">Home</a></li>
+                <li><a href="#about" class="hover:text-cyan-400">About</a></li>
+                <li><a href="#skills" class="hover:text-cyan-400">Skills</a></li>
+                <li><a href="#projects" class="hover:text-cyan-400">Projects</a></li>
+                <li><a href="#contact" class="hover:text-cyan-400">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+            <div>
+                <h2 class="text-5xl font-bold mb-4">
+                    Hi, I'm
+                    <span class="text-cyan-400">Rinisha</span>
+                </h2>
+
+                <h3 class="text-3xl font-semibold mb-4">
+                    Python & Django Developer
+                </h3>
+
+                <p class="text-gray-400 mb-6">
+                    Passionate developer focused on building responsive
+                    web applications using Django, Python,
+                    Tailwind CSS and MySQL.
+                </p>
+
+                <div class="flex gap-4">
+                    <button
+                        class="bg-cyan-500 px-6 py-3 rounded-lg hover:bg-cyan-600 transition">
+                        Download CV
+                    </button>
+
+                    <button
+                        class="border border-cyan-500 px-6 py-3 rounded-lg hover:bg-cyan-500 transition">
+                        Contact Me
+                    </button>
+                </div>
+            </div>
+
+            <div class="flex justify-center">
+                <img src="data:image/jpeg;base64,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"
+                     class="rounded-full border-4 border-cyan-500 shadow-xl">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 bg-slate-900">
+        <div class="max-w-6xl mx-auto px-6">
+
+            <h2 class="text-4xl font-bold text-center mb-10 text-cyan-400">
+                About Me
+            </h2>
+
+            <p class="text-center text-gray-300 text-lg leading-8">
+                I am a passionate Django Developer with experience in
+                building School Management Systems, CRUD Applications,
+                Authentication Systems, and Responsive Web Applications.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-20">
+
+        <h2 class="text-4xl font-bold text-center text-cyan-400 mb-12">
+            My Skills
+        </h2>
+
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-6">
+
+            <div class="bg-slate-800 p-6 rounded-xl text-center">
+                <h3 class="text-xl font-bold">Python</h3>
+            </div>
+
+            <div class="bg-slate-800 p-6 rounded-xl text-center">
+                <h3 class="text-xl font-bold">Django</h3>
+            </div>
+
+            <div class="bg-slate-800 p-6 rounded-xl text-center">
+                <h3 class="text-xl font-bold">MySQL</h3>
+            </div>
+
+            <div class="bg-slate-800 p-6 rounded-xl text-center">
+                <h3 class="text-xl font-bold">Tailwind CSS</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-20 bg-slate-900">
+
+        <h2 class="text-4xl font-bold text-center text-cyan-400 mb-12">
+            Projects
+        </h2>
+
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+
+            <div class="bg-slate-800 rounded-xl overflow-hidden">
+                <img src="https://via.placeholder.com/400x250">
+
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-3">
+                        School Management System
+                    </h3>
+
+                    <p class="text-gray-400">
+                        Student CRUD, Authentication,
+                        Image Upload, Responsive UI.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-xl overflow-hidden">
+                <img src="https://via.placeholder.com/400x250">
+
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-3">
+                        E-Commerce Website
+                    </h3>
+
+                    <p class="text-gray-400">
+                        Cart, Wishlist, Order Management.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-xl overflow-hidden">
+                <img src="https://via.placeholder.com/400x250">
+
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-3">
+                        Portfolio Website
+                    </h3>
+
+                    <p class="text-gray-400">
+                        Built using Tailwind CSS.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20">
+
+        <h2 class="text-4xl font-bold text-center text-cyan-400 mb-12">
+            Contact Me
+        </h2>
+
+        <div class="max-w-xl mx-auto px-6">
+
+            <form class="space-y-4">
+
+                <input
+                    type="text"
+                    placeholder="Your Name"
+                    class="w-full p-4 rounded-lg bg-slate-800">
+
+                <input
+                    type="email"
+                    placeholder="Your Email"
+                    class="w-full p-4 rounded-lg bg-slate-800">
+
+                <textarea
+                    rows="5"
+                    placeholder="Message"
+                    class="w-full p-4 rounded-lg bg-slate-800"></textarea>
+
+                <button
+                    class="w-full bg-cyan-500 py-3 rounded-lg hover:bg-cyan-600">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-center py-6">
+        <p class="text-gray-400">
+            © 2026 Rinisha | Python Django Developer
+        </p>
+    </footer>
+
+</body>
+</html>
